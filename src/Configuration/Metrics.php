@@ -44,7 +44,7 @@ class Metrics extends AbstractConfiguration
         $rootNode = $treeBuilder->getRootNode();
         $rootNode->children()
             ->scalarNode('name')->isRequired()->cannotBeEmpty()->end()
-            ->scalarNode('type')->isRequired()->defaultValue(Constants::METRICS_TYPE)->end()
+            ->scalarNode('type')->isRequired()->end()
             ->integerNode('last_pull')->end()
             ->scalarNode('version')->isRequired()->cannotBeEmpty()->end()
             ->integerNode('utc_startup_timestamp')->isRequired()->min(0)->end()

@@ -16,6 +16,20 @@ whether a change is a breaking change or not.
 
 ---
 
+## [3.8.0](https://github.com/crowdsecurity/php-lapi-client/releases/tag/v3.8.0) - 2026-12-08
+[_Compare with previous release_](https://github.com/crowdsecurity/php-lapi-client/compare/v3.7.1...v3.8.0)
+
+
+### Changed
+
+- Allow Symfony 8 packages
+
+### Fixed
+
+- Remove a default value that was never applied on the required `type` metrics field (Symfony 8 forbids required fields with a default)
+
+---
+
 ## [3.7.1](https://github.com/crowdsecurity/php-lapi-client/releases/tag/v3.7.1) - 2026-02-16
 
 [_Compare with previous release_](https://github.com/crowdsecurity/php-lapi-client/compare/v3.7.0...v3.7.1)

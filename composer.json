@@ -40,13 +40,13 @@
         "ext-json": "*",
         "crowdsec/common": "^3.0.1",
         "psr/cache": "^1.0 || ^2.0 || ^3.0",
-        "symfony/config": "^4.4.44 || ^5.4.11 || ^6.0.11 || ^7.2.0"
+        "symfony/config": "^4.4.44 || ^5.4.11 || ^6.0.11 || ^7.2.0 || ^8.0"
     },
     "require-dev": {
         "ext-curl": "*",
         "phpunit/phpunit": "^8.5.30 || ^9.3",
         "mikey179/vfsstream": "^1.6.11",
-        "symfony/cache": "^5.4.11 || ^6.0.11 || ^7.2.1"
+        "symfony/cache": "^5.4.11 || ^6.0.11 || ^7.2.1 || ^8.0"
     },
     "suggest": {
         "ext-curl": "*"
