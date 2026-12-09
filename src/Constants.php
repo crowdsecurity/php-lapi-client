@@ -65,5 +65,5 @@ class Constants extends CommonConstants
     /**
      * @var string The current version of this library
      */
-    public const VERSION = 'v3.7.1';
+    public const VERSION = 'v3.8.0';
 }
